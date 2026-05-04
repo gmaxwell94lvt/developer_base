@@ -12,7 +12,7 @@ jobs:
     name: 'start step1 local'
     steps:
     - name: Dispatch lvt_module_release event
-      uses: actions/github-script@v7
+      uses: actions/github-script@v9
       env:
         CLIENT_PAYLOAD: ${{ toJSON(github.event.client_payload) }}
         GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
